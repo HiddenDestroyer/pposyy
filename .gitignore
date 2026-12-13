@@ -1,0 +1,13 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+out/
+node_modules/
+*.log
+*.tar.gz
+*.jsonl
+evidence/
+.env
+.env.*
+!.env.example
+*keypair*
+credentials
+token-radar-01-kit/
